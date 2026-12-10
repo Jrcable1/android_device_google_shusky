@@ -27,6 +27,13 @@ PRODUCT_SYSTEM_NAME := generic_system_google
 TARGET_SCREEN_HEIGHT := 2992
 TARGET_SCREEN_WIDTH := 1344
 
+RR_MAINTAINER := Jrcable2
+WITH_GMS := true
+TARGET_FACE_UNLOCK_SUPPORTED := true
+TARGET_SUPPORTS_BLUR := true
+TARGET_SUPPORTS_QUICK_TAP := true
+TARGET_INCLUDE_LIVE_WALLPAPERS := true
+
 PRODUCT_BUILD_PROP_OVERRIDES += \
     BuildDesc="husky-user 17 CP3A.261005.005 16271449 release-keys" \
     BuildSystemDesc="generic_system_google-user 17 CP3A.261005.005 16271449 release-keys" \
