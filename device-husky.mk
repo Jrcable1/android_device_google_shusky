@@ -81,3 +81,6 @@ PRODUCT_SOONG_NAMESPACES += \
 
 # Window extensions
 $(call inherit-product, $(SRC_TARGET_DIR)/product/window_extensions.mk)
+
+# PixelParts
+-include packages/apps/PixelParts/device.mk
