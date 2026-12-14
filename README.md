@@ -1,3 +1,5 @@
+![Shusky · Resurrected Remix rr-17.0 · Pixel 8 Pro (husky) and Pixel 8 (shiba)](art/Shusky-RR-17-16x9.gif)
+
 # Google Pixel 8 Series (shusky)
 
 The Google Pixel 8 series consists of the **Google Pixel 8 (shiba)** and **Google Pixel 8 Pro (husky)**. Both devices are powered by Google's Tensor G3 platform.
