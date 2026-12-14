@@ -34,6 +34,10 @@ TARGET_SUPPORTS_BLUR := true
 TARGET_SUPPORTS_QUICK_TAP := true
 TARGET_INCLUDE_LIVE_WALLPAPERS := true
 
+# Opt in to the managed Pixel presets in Display > Colors.
+TARGET_ENABLE_RR_PIXEL_COLOR_PRESETS := true
+include frameworks/base/rr/pixel-colors/enable.mk
+
 PRODUCT_BUILD_PROP_OVERRIDES += \
     BuildDesc="shiba-user 17 CP3A.261005.005 16271449 release-keys" \
     BuildSystemDesc="generic_system_google-user 17 CP3A.261005.005 16271449 release-keys" \
