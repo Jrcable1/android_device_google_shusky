@@ -4,9 +4,10 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-# Pixel Essentials media flags must precede the RR common product.
+# Pixel Essentials flags must precede the RR common product.
 TARGET_ENABLE_RR_PIXEL_AUDIO := true
 TARGET_ENABLE_RR_PIXEL_HAPTICS := true
+TARGET_ENABLE_RR_PIXEL_ADAPTIVE := true
 
 # Inherit some common stuff
 $(call inherit-product, vendor/rr/config/common_full_phone.mk)
