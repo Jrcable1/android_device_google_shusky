@@ -10,6 +10,12 @@ VENDOR_SECURITY_PATCH := $(BOOT_SECURITY_PATCH)
 
 include device/google/zuma/BoardConfig-common.mk
 
+# Pixel Essentials still checks the final device, product and manufacturer.
+ifneq ($(filter rr_shiba rr_husky,$(TARGET_PRODUCT)),)
+TARGET_SUPPORTS_PIXEL_CLEAR_CALLING := true
+TARGET_SUPPORTS_PIXEL_SMART_5G := true
+endif
+
 # Kernel modules
 BOARD_VENDOR_KERNEL_RAMDISK_KERNEL_MODULES_BLOCKLIST_FILE := $(DEVICE_PATH)/recovery/modules.blocklist.vendor_kernel_boot
 BOARD_VENDOR_KERNEL_RAMDISK_KERNEL_MODULES_LOAD_RAW := $(strip $(shell cat $(DEVICE_PATH)/recovery/modules.load.vendor_kernel_boot))
