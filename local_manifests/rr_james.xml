@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <!--
+    James · Resurrected Remix 17 · Pixel 8 series
+    Base: ResurrectedRemixOS/manifest @ rr-17.0
+    Install in .repo/local_manifests/ and remove overlapping local entries.
+    GMS comes from the base manifest. Private RR access remains separate.
+  -->
+
+  <!-- Sources -->
+  <remote name="james"    fetch="https://github.com/Jrcable1/"         revision="rr-17.0" />
+  <remote name="austin"   fetch="https://github.com/austineyoung2000/" revision="rr-17.0" />
+  <remote name="rr-blobs" fetch="https://github.com/TheMuppets/"       revision="lineage-24.0" />
+
+  <!-- RR forks · Keep the upstream checkout paths and build groups. -->
+  <extend-project name="frameworks_base"           path="frameworks/base"           remote="james" revision="rr-17.0-test" />
+  <extend-project name="packages_apps_Settings"    path="packages/apps/Settings"    remote="james" revision="rr-17.0-test" />
+  <extend-project name="packages_apps_Remixer"     path="packages/apps/Remixer"     remote="james" revision="rr-17.0-test" />
+  <extend-project name="vendor_rr"                 path="vendor/rr"                 remote="james" revision="rr-17.0-test" />
+  <extend-project name="frameworks_opt_slimrecent" path="frameworks/opt/slimrecent" remote="austin" revision="rr-17.0" />
+
+  <!-- Pixel Essentials · Feature availability depends on each product's flags. -->
+  <project name="pixel-essentials" path="vendor/pixel-essentials" remote="james" revision="rr-17.0" />
+
+  <!-- Tensor G3 · Shusky covers Husky and Shiba, Akita has its own tree. -->
+  <project name="android_device_google_zuma"   path="device/google/zuma"   remote="james" revision="seventeen" />
+  <project name="android_device_google_shusky" path="device/google/shusky" remote="james" revision="seventeen" />
+  <project name="android_device_google_akita"  path="device/google/akita"  remote="james" revision="seventeen" />
+
+  <!-- Kernel 6.1 prebuilts -->
+  <project name="android_device_google_shusky-kernels" path="device/google/shusky-kernels" remote="james" revision="lineage-24.0" />
+  <project name="android_device_google_akita-kernels"  path="device/google/akita-kernels"  remote="james" revision="lineage-24.0" />
+
+  <!-- Proprietary vendor trees · Pixel 8 Pro, Pixel 8 and Pixel 8a -->
+  <project name="proprietary_vendor_google_husky" path="vendor/google/husky" remote="rr-blobs" />
+  <project name="proprietary_vendor_google_shiba" path="vendor/google/shiba" remote="rr-blobs" />
+  <project name="proprietary_vendor_google_akita" path="vendor/google/akita" remote="rr-blobs" />
+
+  <!-- All three RR products inherit vendor/google/faceunlock/config.mk. -->
+  <project name="vendor_google_faceunlock" path="vendor/google/faceunlock" remote="austin" revision="seventeen" />
+</manifest>
